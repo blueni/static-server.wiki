@@ -8,14 +8,14 @@
 ![浏览器截图](./asserts/view.jpg)  
 
 已完成的项目文件结构如下：  
-![目录截图](./asserts/files-last.jpg)
+![目录截图](./asserts/files-last.jpg)  
 
 这是本教程的终极目标，wtf,这么多的文件,是不是瞬间不想看了？别着急，我们一步步来，先
 从简单的一两个文件开始。  
 
 命令行或git bash下进入项目路径，执行`git checkout 0-create-server`进入我们第一节的
 标签下，这时再看看项目文件：  
-![目录截图](./asserts/files0.jpg)
+![目录截图](./asserts/files0.jpg)  
 哦咩，就俩文件，现在心情总算可以美美哒。  
 
 `package.json`是node项目包描述文件，请[点击链接](http://www.mujiang.info/translation/npmjs/files/package.json.html)查看相关说明。
@@ -48,5 +48,6 @@ http.createServer( ( req, res ) => {
 该回调函数有req与res两个参数，分别表示客户端请求对象与服务端响应对象。在函数内调用res.end方法
 即返回客户一个'hello world'字符串。  
 
-最后在控制台打印一条语句。一个网络服务器居然这么容易就创建完成了，node真任性，有了它，一口气写十个
-服务器都不怕~
+最后一行在控制台输出一条语句。一个网络服务器就这么创建完成了。现在再运行node index.js命令，刷新浏览器就能看到效果了。  
+ ![浏览器截图](./asserts/view0.jpg)  
+node实现服务器，简单、任性，有了它，一口气写十个都不怕~
