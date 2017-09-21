@@ -1,10 +1,10 @@
 # 目录
 
-* [前言](front.md)
-* [第零节](lesson0.md)
-* [第一节](lesson1.md)
-* [第二节](lesson2.md)
-* [第三节](lesson3.md)
-* [第四节](lesson4.md)
-* [第五节](lesson5.md)
-* [第六节](lesson6.md)
+* [前言](front)
+* [第零节](lesson0)
+* [第一节](lesson1)
+* [第二节](lesson2)
+* [第三节](lesson3)
+* [第四节](lesson4)
+* [第五节](lesson5)
+* [第六节](lesson6)
