@@ -50,4 +50,5 @@ http.createServer( ( req, res ) => {
 
 最后一行在控制台输出一条语句。一个网络服务器就这么创建完成了。现在再运行node index.js命令，刷新浏览器就能看到效果了。  
  ![浏览器截图](./asserts/view0.jpg)  
+ 
 node实现服务器，简单、任性，有了它，一口气写十个都不怕~
